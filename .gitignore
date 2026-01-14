@@ -1,0 +1,5 @@
+*.o
+tests/data/
+tests/zip_tests
+tests/list_zip
+examples/list_zip
